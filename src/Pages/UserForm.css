@@ -1,0 +1,65 @@
+/* TOGGLE WRAPPER */
+
+.toggle-buttons{
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 10px;
+
+    margin: 30px auto;
+
+    width: fit-content;
+
+    padding: 8px;
+
+    background: rgba(255,255,255,0.8);
+
+    backdrop-filter: blur(12px);
+
+    border-radius: 18px;
+
+    box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+}
+
+/* BUTTON */
+
+.btn{
+    border: none;
+
+    padding: 12px 28px;
+
+    border-radius: 14px;
+
+    background: transparent;
+
+    color: #475569;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.btn:hover{
+    transform: translateY(-2px);
+
+    color: #4f46e5;
+}
+
+/* ACTIVE */
+
+.active-btn{
+    background: linear-gradient(
+        135deg,
+        #6366f1,
+        #8b5cf6
+    );
+
+    color: white;
+
+    box-shadow: 0 8px 18px rgba(99,102,241,0.25);
+}

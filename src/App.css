@@ -1,0 +1,260 @@
+/* ================= GLOBAL ================= */
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  font-family: "Poppins", sans-serif;
+  background: #f8fafc;
+  color: #1e293b;
+}
+
+/* ================= NAVBAR ================= */
+
+
+/* ================= NAVBAR ================= */
+
+.custom-navbar{
+    background: linear-gradient(
+        135deg,
+        #fff7ed,
+        #fae8ff
+    ) !important;
+
+    padding: 14px 28px !important;
+
+    box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+}
+
+/* LOGO */
+
+.navbar-brand{
+    color: #7c3aed !important;
+
+    font-size: 24px;
+
+    font-weight: 700;
+}
+
+/* NAV LINKS */
+
+.nav-link{
+    color: #5b5563 !important;
+
+    font-weight: 500;
+
+    margin: 0 6px;
+
+    transition: 0.3s;
+}
+
+.nav-link:hover{
+    color: #9333ea !important;
+}
+
+/* CART */
+
+.nav-link.fw-bold{
+    background: white;
+
+    color: #9333ea !important;
+
+    padding: 8px 16px !important;
+
+    border-radius: 14px;
+
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+.nav-link.fw-bold:hover{
+    background: #9333ea;
+
+    color: white !important;
+}
+
+/* ================= FOOTER ================= */
+
+footer{
+  background: white;
+
+  padding: 20px;
+
+  text-align: center;
+
+  border-top: 1px solid #e2e8f0;
+
+  color: #64748b;
+
+  margin-top: 40px;
+}
+
+/* ================= PAGE ================= */
+
+.page-container{
+  min-height: 80vh;
+
+  padding: 20px;
+}
+
+/* ================= IMAGES ================= */
+
+.page-img{
+  width: 80%;
+
+  max-width: 900px;
+
+  border-radius: 18px;
+
+  margin: 20px 0;
+
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+/* ================= PRODUCT LIST ================= */
+
+.parent{
+  display: flex;
+
+  flex-wrap: wrap;
+
+  justify-content: center;
+
+  gap: 20px;
+
+  padding: 20px;
+}
+
+/* ================= CARD ================= */
+
+.card{
+  width: 230px;
+
+  border: none;
+
+  padding: 18px;
+
+  text-align: center;
+
+  border-radius: 20px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  background: white;
+
+  box-shadow: 0 6px 16px rgba(0,0,0,0.06);
+
+  transition: 0.3s;
+}
+
+.card:hover{
+  transform: translateY(-6px);
+
+  box-shadow: 0 12px 24px rgba(0,0,0,0.1);
+}
+
+/* CARD IMAGE */
+
+.card img{
+  border-radius: 14px;
+
+  height: 180px;
+
+  object-fit: contain;
+}
+
+/* CARD TITLE */
+
+.card h1{
+  font-size: 18px;
+
+  margin: 12px 0;
+
+  color: #1e293b;
+}
+
+/* ================= FORM ================= */
+
+form{
+  width: 320px;
+
+  margin: auto;
+}
+
+/* INPUT */
+
+input{
+  width: 100%;
+
+  padding: 12px;
+
+  border-radius: 10px;
+
+  border: 1px solid #dbe4ee;
+
+  outline: none;
+
+  background: white;
+
+  transition: 0.3s;
+}
+
+input:focus{
+  border-color: #6366f1;
+
+  box-shadow: 0 0 0 4px rgba(99,102,241,0.12);
+}
+
+/* ================= PRICE ================= */
+
+.price{
+  margin-top: auto;
+
+  background: linear-gradient(
+      135deg,
+      #6366f1,
+      #8b5cf6
+  );
+
+  color: white;
+
+  padding: 8px 14px;
+
+  border-radius: 10px;
+
+  font-weight: 600;
+}
+
+/* ================= BUTTONS ================= */
+
+button{
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+button:hover{
+  transform: translateY(-2px);
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:768px){
+
+  .navbar{
+    padding: 12px !important;
+  }
+
+  .card{
+    width: 100%;
+    max-width: 320px;
+  }
+
+  .page-img{
+    width: 100%;
+  }
+}
